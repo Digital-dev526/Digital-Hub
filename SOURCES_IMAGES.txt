@@ -1,0 +1,24 @@
+DIGITAL HUB V1.2 — SOURCES DES VISUELS EXTERNES
+
+Les images des collections Mobile, Desktop et Graphics sont affichées depuis Unsplash.
+Chaque bouton « Voir la source » mène à la page de l’image, où figurent le photographe et la licence.
+
+MOBILE
+- Logan Voss — https://unsplash.com/photos/abstract-purple-and-black-digital-glitch-art-ZBfvPOztPjs
+- Steve A Johnson — https://unsplash.com/photos/abstract-purple-and-blue-swirling-forms-eAFGJn-JvqY
+- Logan Voss — https://unsplash.com/photos/a-deep-purple-abstract-background-with-a-subtle-grid-pattern-xklX5676zUA
+- Veli Batuhan Aytaç — https://unsplash.com/photos/purple-abstract-flowing-curves-5qAq0fkc2kE
+
+DESKTOP
+- Marek Pavlík — https://unsplash.com/photos/purple-clouds-and-swirls-make-a-cosmic-display-DPcGXBCNL0c
+- MJH SHIKDER — https://unsplash.com/photos/a-computer-generated-image-of-a-futuristic-landscape-U62hhCof3xA
+- Steve A Johnson — https://unsplash.com/photos/abstract-landscape-with-purple-and-blue-hues-j2QR44_mkGM
+- Logan Voss — https://unsplash.com/photos/purple-neon-lights-speed-through-space-Dv4aBOYyB1M
+
+GRAPHICS
+- Puscas Adryan — https://unsplash.com/photos/abstract-iridescent-fluid-shape-on-purple-background-L_HklNsMvaY
+- Steve A Johnson — https://unsplash.com/photos/abstract-dark-cubes-with-vibrant-purple-light-ZY_XOdJ6low
+- Steve A Johnson — https://unsplash.com/photos/a-purple-and-pink-abstract-background-with-shapes-zwXhwJzv_lU
+- Logan Voss — https://unsplash.com/photos/abstract-geometric-shapes-with-neon-blue-and-purple-light--FloVXibdb0
+
+Vérifie toujours les conditions de la licence sur la page source avant toute réutilisation hors de ce site.
